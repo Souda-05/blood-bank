@@ -1,0 +1,74 @@
+{% load static %}
+<!DOCTYPE html>
+
+<head>
+    <style>
+        .xyz{
+          margin-bottom: 0;
+          background-image: url('{% static "image/homepage.2.jpg" %}');
+          background-size: cover; /* Ensure the image covers the entire element */
+    background-position:center; /* Center the image */
+    background-repeat: no-repeat; /* Prevent the image from repeating */
+   
+        }
+.welcome-box {
+    background:transparent;/* Semi-transparent background */
+  
+    border-radius: 1000px;
+    
+    padding: 20px;
+    text-align: center;
+    width: 1000%;
+    max-width: 1000px;
+    height: inherit;
+}
+
+.welcome-box h1 {
+    margin-top: 0;
+    font-size: 24px;
+    color: #881f1f;
+    font-weight: bold; 
+}
+
+.welcome-box p {
+    color: #444343;
+    margin: 20px 0;
+    font-weight: bold; 
+}
+
+      </style>
+      
+</head>
+
+
+<body>
+  {% include "blood/navbar.html" %}
+<br>
+<section id="section-jumbotron" style="margin-bottom: 0px; padding: 0px 0;" class="jumbotron jumbotron-fluid d-flex justify-content-center align-items-center xyz">
+    <div class="container text-center">
+        <br><br><br><br><br><br><br><br><br><br>
+         <div class="welcome-box">
+        <h1>                                  Welcome to Our Website!</h1>
+        <p>                        We're glad to have you here. Explore our site to find out more about what we offer.</p>
+        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+     
+       
+    </div>
+     
+      
+    </div>  
+  </section>
+
+
+  <div class="jumbotron" style="margin-top: 0px; margin-bottom: 0px; padding: 1px 0;">
+
+    <p class="lead text-center">“And whoever saves one – it is as if he had saved mankind entirely.” - (Quran, Surah Al-Ma'idah 5:32)</p>
+    <p class="text-center">Donating blood with the intention of helping and saving lives aligns with Islamic values of compassion, charity, and community welfare.</p>
+    
+  </div>
+  {% include "blood/footer.html" %}
+
+
+</body>
+
+ </html>
